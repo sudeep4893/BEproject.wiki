@@ -1,1 +1,2 @@
-Welcome to the BEproject wiki!
+
+Probabilistic aspect mining model (PAMM).
